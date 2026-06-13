@@ -1,0 +1,6 @@
+{
+  "name": "Sovannaphumi School - Employment Contract Generator",
+  "description": "កម្មវិធីបំពេញកិច្ចសន្យាការងារគ្រូបង្រៀន (Teaching Staff) នៃសាលារៀន សុវណ្ណភូមិ យ៉ាងងាយស្រួល ជាមួយនឹងការបោះពុម្ព (Print/PDF) យ៉ាងស្អាត។",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

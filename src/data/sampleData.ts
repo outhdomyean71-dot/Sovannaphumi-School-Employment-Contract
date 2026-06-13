@@ -1,0 +1,118 @@
+/**
+ * @license
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+import { ContractData } from '../types';
+
+export const sampleContractData: ContractData = {
+  campusKh: 'សាខាទួលគោក ២',
+  campusEn: 'Tuol Kork II',
+  representativeKh: 'លី ហុង',
+  representativeEn: 'Ly Hong',
+  representativeRoleKh: 'នាយិកាសាលា',
+  representativeRoleEn: 'School Principal',
+  
+  employeeKh: 'អៀន ឧត្តម',
+  employeeEn: 'Yean Outhdom',
+  employeeId: '0987654321',
+  employeePhone: '012 345 678',
+  
+  houseNo: '១២អា (12A)',
+  street: '៣១៥ (315)',
+  village: 'ភូមិ១',
+  sangkatKh: 'បឹងកក់១',
+  sangkatEn: 'Boeung Kak I',
+  khanKh: 'ទួលគោក',
+  khanEn: 'Tuol Kork',
+  cityKh: 'ភ្នំពេញ',
+  cityEn: 'Phnom Penh',
+  countryKh: 'កម្ពុជា',
+  countryEn: 'Cambodia',
+  
+  positionKh: 'គ្រូបង្រៀនភាសាអង់គ្លេស',
+  positionEn: 'English Teacher',
+  reportsToKh: 'នាយិកាសាលា',
+  reportsToEn: 'School Principal',
+  
+  startDateDay: '០១',
+  startDateMonthKh: 'កក្កដា',
+  startDateMonthEn: 'July',
+  startDateYear: '២០២៦',
+  
+  endDateDay: '៣០',
+  endDateMonthKh: 'មិថុនា',
+  endDateMonthEn: 'June',
+  endDateYear: '២០២៧',
+  
+  startDateEn: 'July 01, 2026',
+  endDateEn: 'June 30, 2027',
+  
+  workingHoursType: 'fullTime',
+  ftMorningStart: '០៧:៣០',
+  ftMorningEnd: '១១:៣០',
+  ftAfternoonStart: '១៣:៣០',
+  ftAfternoonEnd: '១៧:០០',
+  workDaysKh: 'ច័ន្ទ ដល់ សុក្រ',
+  workDaysEn: 'Monday to Friday',
+  
+  paymentType: 'monthly',
+  monthlySalaryAmount: '៨៥០',
+  hourlyRateAmount: '១២',
+  
+  signingDateEmployer: '13/06/2026',
+  signingDateWitness: '13/06/2026',
+  signingDateEmployee: '13/06/2026',
+};
+
+// Return a fresh blank copy
+export const getBlankContractData = (): ContractData => ({
+  campusKh: '',
+  campusEn: '',
+  representativeKh: '',
+  representativeEn: '',
+  representativeRoleKh: '',
+  representativeRoleEn: '',
+  employeeKh: '',
+  employeeEn: '',
+  employeeId: '',
+  employeePhone: '',
+  houseNo: '',
+  street: '',
+  village: '',
+  sangkatKh: '',
+  sangkatEn: '',
+  khanKh: '',
+  khanEn: '',
+  cityKh: '',
+  cityEn: '',
+  countryKh: 'កម្ពុជា',
+  countryEn: 'Cambodia',
+  positionKh: '',
+  positionEn: '',
+  reportsToKh: '',
+  reportsToEn: '',
+  startDateDay: '',
+  startDateMonthKh: '',
+  startDateMonthEn: '',
+  startDateYear: '',
+  endDateDay: '',
+  endDateMonthKh: '',
+  endDateMonthEn: '',
+  endDateYear: '',
+  startDateEn: '',
+  endDateEn: '',
+  workingHoursType: 'fullTime',
+  ftMorningStart: '07:30',
+  ftMorningEnd: '11:30',
+  ftAfternoonStart: '13:30',
+  ftAfternoonEnd: '17:00',
+  workDaysKh: 'ច័ន្ទ ដល់ សុក្រ',
+  workDaysEn: 'Monday to Friday',
+  paymentType: 'monthly',
+  monthlySalaryAmount: '',
+  hourlyRateAmount: '',
+  signingDateEmployer: '',
+  signingDateWitness: '',
+  signingDateEmployee: '',
+});

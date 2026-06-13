@@ -1,0 +1,71 @@
+{
+  "entities": {
+    "Contract": {
+      "title": "Contract",
+      "description": "Employment Contract data representing a teacher's school contract",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Owner user UID" },
+        "title": { "type": "string", "description": "Custom identifying name for the contract" },
+        "campusKh": { "type": "string" },
+        "campusEn": { "type": "string" },
+        "representativeKh": { "type": "string" },
+        "representativeEn": { "type": "string" },
+        "representativeRoleKh": { "type": "string" },
+        "representativeRoleEn": { "type": "string" },
+        "employeeKh": { "type": "string" },
+        "employeeEn": { "type": "string" },
+        "employeeId": { "type": "string" },
+        "employeePhone": { "type": "string" },
+        "houseNo": { "type": "string" },
+        "street": { "type": "string" },
+        "village": { "type": "string" },
+        "sangkatKh": { "type": "string" },
+        "sangkatEn": { "type": "string" },
+        "khanKh": { "type": "string" },
+        "khanEn": { "type": "string" },
+        "cityKh": { "type": "string" },
+        "cityEn": { "type": "string" },
+        "countryKh": { "type": "string" },
+        "countryEn": { "type": "string" },
+        "positionKh": { "type": "string" },
+        "positionEn": { "type": "string" },
+        "reportsToKh": { "type": "string" },
+        "reportsToEn": { "type": "string" },
+        "startDateDay": { "type": "string" },
+        "startDateMonthKh": { "type": "string" },
+        "startDateMonthEn": { "type": "string" },
+        "startDateYear": { "type": "string" },
+        "endDateDay": { "type": "string" },
+        "endDateMonthKh": { "type": "string" },
+        "endDateMonthEn": { "type": "string" },
+        "endDateYear": { "type": "string" },
+        "startDateEn": { "type": "string" },
+        "endDateEn": { "type": "string" },
+        "workingHoursType": { "type": "string" },
+        "ftMorningStart": { "type": "string" },
+        "ftMorningEnd": { "type": "string" },
+        "ftAfternoonStart": { "type": "string" },
+        "ftAfternoonEnd": { "type": "string" },
+        "workDaysKh": { "type": "string" },
+        "workDaysEn": { "type": "string" },
+        "paymentType": { "type": "string" },
+        "monthlySalaryAmount": { "type": "string" },
+        "hourlyRateAmount": { "type": "string" },
+        "signingDateEmployer": { "type": "string" },
+        "signingDateWitness": { "type": "string" },
+        "signingDateEmployee": { "type": "string" },
+        "customLogoUrl": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "employeeEn", "campusEn"]
+    }
+  },
+  "firestore": {
+    "contracts/{contractId}": {
+      "schema": "Contract",
+      "description": "Exhaustive collection of generated/saved contracts"
+    }
+  }
+}
